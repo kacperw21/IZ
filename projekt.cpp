@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>	
 using namespace std;
 
 bool czy_pierwsza(int liczba)
@@ -25,7 +25,16 @@ int main()
 	cout <<"podaj liczba calkowita: ";
 	cin >>liczba;
 
+
 	cout << "wczytana liczba: " << liczba <<endl;
+
+	if (liczba <=0)
+	{
+	cout << "podana liczba nie jest dodatnia" <<endl;
+	}
+	
+	cout << "wczytana liczba " <<liczba <<endl;
+
 
 	if(czy_pierwsza(liczba))
 	cout << "liczba jest pierwsza" <<endl;
