@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>	
 using namespace std;
 
 int main()
@@ -8,7 +8,12 @@ int main()
 cout <<"podaj liczba calkowita: ";
 cin >>liczba;
 
-cout << "wczytana liczba: " << liczba <<endl;
+	if (liczba <=0)
+	{
+	cout << "podana liczba nie jest dodatnia" <<endl;
+	}
+	
+	cout << "wczytana liczba " <<liczba <<endl;
 
 return 0;
 }
